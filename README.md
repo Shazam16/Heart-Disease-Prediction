@@ -1,7 +1,7 @@
 # Heart Disease Prediction
 
-- LinkedIn [Hema Kalyan Murapaka](https://www.linkedin.com/in/hemakalyan)
-- Medium [KalyanMurapaka274](https://medium.com/@kalyanmurapaka274)
+- LinkedIn [https://www.linkedin.com/in/shahzaman-ahmad-562b56278/)
+- Medium [https://www.linkedin.com/in/shahzaman-ahmad-562b56278/)
 
 
 ## About The Project
@@ -149,7 +149,7 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 
 ## Contact
 
-Hema Kalyan Murapaka - [@kalyanmurapaka274@gmail.com](kalyanmurapaka274@gmail.com)
+shahzaman ahmad - [shahzamanahmad444@gmail.com](shahzamanahmad444@gmail.com)
 
 
 ## Acknowledgements
